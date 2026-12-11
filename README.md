@@ -1,6 +1,6 @@
 # Example Studio, Furniture Gallery (Demo)
 
-Static demo site for a furniture/interior brand portfolio, for showing prospective English-speaking leads (gallery redesign, agency landing page work). Sample brand and content only, no real client data.
+Static demo website for a furniture and interior studio. Sample brand and content only, built by Rivenhold.
 
 ## How to use
 
